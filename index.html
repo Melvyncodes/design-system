@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Proof Signals · Print shop design system</title>
+  <link rel="stylesheet" href="./kit.css">
+  <link rel="stylesheet" href="./studio.css">
+</head>
+<body>
+<main>
+  <header>
+    <div class="ink-strip" aria-hidden="true"><i></i><i></i><i></i></div>
+    <p class="imprint">Print shop design system</p>
+    <h1>Proof Signals</h1>
+    <p>Choose a job status and take the component into your own print queue.</p>
+  </header>
+  <div class="workbench">
+    <form id="controls">
+      <fieldset><legend>Job status</legend>
+        <label><input type="radio" name="stage" value="review" checked> Awaiting proof</label>
+        <label><input type="radio" name="stage" value="hold"> Files on hold</label>
+        <label><input type="radio" name="stage" value="ready"> Ready for press</label>
+      </fieldset>
+      <fieldset><legend>Component</legend>
+        <label><input type="radio" name="format" value="tag" checked> Compact tag</label>
+        <label><input type="radio" name="format" value="notice"> Action notice</label>
+      </fieldset>
+    </form>
+    <div class="sheet">
+      <h2>Specimen</h2>
+      <div class="mount" id="preview" aria-live="polite"></div>
+      <h2>Use this component</h2>
+      <p>Save the stylesheet alongside your page. Add the link and component below to your HTML.</p>
+      <pre><code id="source"></code></pre>
+      <a href="./kit.css" download="kit.css">Download stylesheet</a>
+    </div>
+  </div>
+</main>
+<script type="module" src="./app.mjs"></script>
+</body>
+</html>

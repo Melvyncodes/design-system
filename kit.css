@@ -1,0 +1,30 @@
+/* Reusable print-shop components. Include this file beside your markup. */
+.ps-signal {
+  --ps-ink: #3f2577;
+  --ps-stock: #ddd6ec;
+  background: var(--ps-stock);
+  color: var(--ps-ink);
+  font: 1rem/1.5 system-ui, sans-serif;
+  overflow-wrap: anywhere;
+}
+.ps-signal[data-stage="hold"] {
+  --ps-ink: #651b3e;
+  --ps-stock: #f4d7e5;
+}
+.ps-signal[data-stage="ready"] {
+  --ps-ink: #0b4144;
+  --ps-stock: #d0e6e7;
+}
+.ps-tag {
+  display: inline-block;
+  font-weight: 700;
+  padding: .2em .7em;
+  border-inline-start: .3em solid currentColor;
+}
+.ps-notice {
+  max-width: 33rem;
+  padding: 1rem 1.25rem;
+  border-block-start: .3rem solid currentColor;
+}
+.ps-notice strong { display: block; font-size: 1.25em; }
+.ps-notice p { margin: .25em 0 0; }
