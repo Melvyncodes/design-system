@@ -27,3 +27,13 @@ input:focus-visible { outline-color: white; }
   form { display: flex; flex-wrap: wrap; gap: 1rem 2rem; }
   fieldset { margin: 0; }
 }
+
+
+/* Copy selected component markup with a manual selection fallback */
+#source{white-space:pre-wrap;overflow-wrap:anywhere}#copy-code{padding:.65rem 1rem;background:#302143;color:white;font:inherit;border:0;margin-bottom:.7rem;margin-right:.8rem}.mount{min-width:0}.sheet{overflow-wrap:anywhere}
+:where(h1,h2,h3){text-wrap:balance}
+:where(button,summary,a,input,textarea,select):focus-visible{outline:3px solid currentColor;outline-offset:3px}
+:where(button,select,summary){cursor:pointer}
+:where(button:disabled,select:disabled){cursor:default}
+@media(max-width:40rem){main,fieldset,section,article,form,form>*{min-width:0}h1,h2,h3,p,li,dd{overflow-wrap:anywhere}input:not([type=checkbox]):not([type=radio]),textarea,select{font-size:16px;max-width:100%}button,summary{min-height:44px}}
+@media(prefers-reduced-motion:no-preference){button:not(:disabled){transition:filter .16s ease,box-shadow .16s ease}button:not(:disabled):hover{filter:brightness(1.08);box-shadow:0 2px 7px #0002}}

@@ -10,3 +10,25 @@ function render() {
 }
 controls.addEventListener("change", render);
 render();
+
+const copyCode=document.createElement('button');
+copyCode.id='copy-code';
+copyCode.type='button';
+copyCode.textContent='Copy markup';
+const sourceCode=document.querySelector('#source');
+sourceCode.closest('pre').after(copyCode);
+copyCode.onclick=async()=>{
+ const text=sourceCode.textContent;
+ try{
+  await navigator.clipboard.writeText(text);
+  if(text===sourceCode.textContent)copyCode.textContent='Copied';
+ }catch{
+  const range=document.createRange();
+  range.selectNodeContents(sourceCode);
+  const selection=window.getSelection();
+  selection.removeAllRanges();
+  selection.addRange(range);
+  copyCode.textContent='Selected · use Copy';
+ }
+};
+controls.addEventListener('change',()=>{copyCode.textContent='Copy markup';});
