@@ -1,19 +1,19 @@
 /* Reusable print-shop components. Include this file beside your markup. */
 .ps-signal {
-  --ps-ink: #3f2577;
-  --ps-stock: #ddd6ec;
+  --ps-ink: #3B2418;
+  --ps-stock: #8EC5FF;
   background: var(--ps-stock);
   color: var(--ps-ink);
   font: 1rem/1.5 system-ui, sans-serif;
   overflow-wrap: anywhere;
 }
 .ps-signal[data-stage="hold"] {
-  --ps-ink: #651b3e;
-  --ps-stock: #f4d7e5;
+  --ps-ink: #3B2418;
+  --ps-stock: #F2E8DA;
 }
 .ps-signal[data-stage="ready"] {
-  --ps-ink: #0b4144;
-  --ps-stock: #d0e6e7;
+  --ps-ink: #202B20;
+  --ps-stock: #9CAF88;
 }
 .ps-tag {
   display: inline-block;
