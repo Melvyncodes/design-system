@@ -1,27 +1,27 @@
 * { box-sizing: border-box; }
-body { margin: 0; background: #2a1950; color: #fff; font: 1.05rem/1.55 system-ui, sans-serif; }
+body { margin: 0; background: #3B2418; color: #FFFDF8; font: 1.05rem/1.55 system-ui, sans-serif; }
 main { margin: auto; max-width: 68rem; padding: clamp(1.25rem, 5vw, 4rem); }
 header { position: relative; padding-bottom: 1.4rem; }
 header p { max-width: 40rem; }
 .imprint, legend, h2 { font: bold .92rem/1.4 Consolas, monospace; text-transform: uppercase; letter-spacing: .08em; }
 .ink-strip { display: flex; width: 5.5rem; height: .55rem; }
-.ink-strip i { flex: 1; background: #ddd6ec; }
-.ink-strip i:nth-child(2) { background: #f4d7e5; }
-.ink-strip i:last-child { background: #d0e6e7; }
+.ink-strip i { flex: 1; background: #D8E7F5; }
+.ink-strip i:nth-child(2) { background: #D8E7F5; }
+.ink-strip i:last-child { background: #D8E7F5; }
 h1 { font-size: clamp(3.1rem, 9vw, 7rem); letter-spacing: -.065em; line-height: .98; margin: .18em 0; }
-.workbench { display: grid; grid-template-columns: minmax(13rem, 1fr) minmax(0, 2.6fr); border-top: 1px solid #aa98cf; }
+.workbench { display: grid; grid-template-columns: minmax(13rem, 1fr) minmax(0, 2.6fr); border-top: 1px solid #896E5B; }
 form, .sheet { padding: clamp(1rem, 3vw, 2rem); }
 form { padding-left: 0; }
 fieldset { border: 0; padding: 0; margin: 0 0 1.5rem; }
 legend, h2 { margin: 0 0 .85rem; }
 label { display: flex; align-items: center; gap: .6rem; padding: .45rem 0; cursor: pointer; }
-input { width: 1.15rem; height: 1.15rem; accent-color: #ddd6ec; }
-.sheet { background: #f6f5fa; color: #2a1950; }
-.mount { background: white; border: 1px solid #aa98cf; min-height: 10rem; display: grid; align-content: center; justify-items: start; margin: 0 0 2rem; padding: 1.25rem; }
-pre { white-space: pre-wrap; overflow-wrap: anywhere; background: #ddd6ec; padding: 1rem; font: .95rem/1.55 Consolas, monospace; }
-a { color: #3f2577; font-weight: 700; text-underline-offset: .2em; }
+input { width: 1.15rem; height: 1.15rem; accent-color: #D8E7F5; }
+.sheet { background: #FFFDF8; color: #3B2418; }
+.mount { background: #FFFDF8; border: 1px solid #896E5B; min-height: 10rem; display: grid; align-content: center; justify-items: start; margin: 0 0 2rem; padding: 1.25rem; }
+pre { white-space: pre-wrap; overflow-wrap: anywhere; background: #D8E7F5; padding: 1rem; font: .95rem/1.55 Consolas, monospace; }
+a { color: #3B2418; font-weight: 700; text-underline-offset: .2em; }
 :focus-visible { outline: 3px solid currentColor; outline-offset: 3px; }
-input:focus-visible { outline-color: white; }
+input:focus-visible { outline-color: #FFFDF8; }
 @media (max-width: 42rem) {
   .workbench { grid-template-columns: minmax(0, 1fr); }
   form { display: flex; flex-wrap: wrap; gap: 1rem 2rem; }
@@ -30,10 +30,21 @@ input:focus-visible { outline-color: white; }
 
 
 /* Copy selected component markup with a manual selection fallback */
-#source{white-space:pre-wrap;overflow-wrap:anywhere}#copy-code{padding:.65rem 1rem;background:#302143;color:white;font:inherit;border:0;margin-bottom:.7rem;margin-right:.8rem}.mount{min-width:0}.sheet{overflow-wrap:anywhere}
+#source{white-space:pre-wrap;overflow-wrap:anywhere}#copy-code{padding:.65rem 1rem;background:#3B2418;color:#FFFDF8;font:inherit;border:0;margin-bottom:.7rem;margin-right:.8rem}.mount{min-width:0}.sheet{overflow-wrap:anywhere}
 :where(h1,h2,h3){text-wrap:balance}
 :where(button,summary,a,input,textarea,select):focus-visible{outline:3px solid currentColor;outline-offset:3px}
 :where(button,select,summary){cursor:pointer}
 :where(button:disabled,select:disabled){cursor:default}
 @media(max-width:40rem){main,fieldset,section,article,form,form>*{min-width:0}h1,h2,h3,p,li,dd{overflow-wrap:anywhere}input:not([type=checkbox]):not([type=radio]),textarea,select{font-size:16px;max-width:100%}button,summary{min-height:44px}}
 @media(prefers-reduced-motion:no-preference){button:not(:disabled){transition:filter .16s ease,box-shadow .16s ease}button:not(:disabled):hover{filter:brightness(1.08);box-shadow:0 2px 7px #0002}}
+
+/* Brown, cream and baby blue */
+.ink-strip i{background:#8EC5FF}
+.ink-strip i:nth-child(2){background:#F2E8DA}
+.ink-strip i:last-child{background:#9CAF88}
+.sheet{background:#F2E8DA}
+#copy-code{background:#8EC5FF;color:#3B2418}
+input{accent-color:#8EC5FF}
+@media screen {
+  :is(button,a,select,input,textarea,summary):focus-visible { outline: 3px solid #3B2418; outline-offset: 3px; box-shadow: 0 0 0 3px #FFFDF8; }
+}
