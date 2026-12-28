@@ -4,7 +4,7 @@
   --ps-stock: #EDE6EE;
   background: var(--ps-stock);
   color: var(--ps-ink);
-  font: 1rem/1.5 system-ui, sans-serif;
+  font: 1rem/1.5 "Poppins", system-ui, sans-serif;
   overflow-wrap: anywhere;
 }
 .ps-signal[data-stage="hold"] {
